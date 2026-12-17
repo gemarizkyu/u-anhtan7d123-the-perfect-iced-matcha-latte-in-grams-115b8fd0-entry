@@ -19,4 +19,4 @@ Writes the recipe to `/output/entry.txt` (477 characters, under the
 
 ---
 
-<sub>Entered on [make.fun](https://make.fun/r/yyra59b6)</sub>
+<sub>Entered on [make.fun](https://make.fun/?ref=yyra59b6)</sub>
